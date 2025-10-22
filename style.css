@@ -1,0 +1,53 @@
+*{
+    outline: none;
+    text-decoration: none;
+}
+h1{
+    cursor:pointer;
+}
+.texte{
+    width: auto;
+    margin-left: 20px;
+    margin-right: 20px;
+    border: 2px, solid;
+    background-color: aliceblue;
+}
+.card{
+    font-size: 20px;
+    text-align: center;
+    display: block;
+    border-top-right-radius: 10px;
+    justify-self: center;
+    /*width: 50%;*/
+    width: 340px;
+    margin:auto;
+    margin-top: 10%;
+    border: 2px solid ;
+    box-shadow: 2px 2px 2px ;
+    background-color: aliceblue;
+
+}
+input::placeholder{
+    font-size: 25px;
+    margin-left: 20px;
+
+}
+input{
+    height: 51px;
+    width: 75%;
+    font-size: 25px;
+    border-radius: 10px;
+   
+}
+.button{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+button{
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px ;
+}
